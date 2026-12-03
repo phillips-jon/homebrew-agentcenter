@@ -11,7 +11,7 @@ cask "agentcenter" do
 
   livecheck do
     url "https://agentcenter.sh/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
