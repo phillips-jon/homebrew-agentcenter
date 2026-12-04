@@ -1,8 +1,8 @@
 # Homebrew cask. scripts/release.sh fills in version and sha256; copy this file to the tap
 # (phillips-jon/homebrew-agentcenter, as Casks/agentcenter.rb) so `brew install --cask phillips-jon/agentcenter/agentcenter` works.
 cask "agentcenter" do
-  version "0.1.6"
-  sha256 "a2aefea50f054b41902e5c30477a712a03cde6b2be37ebc6c54580db9b321a04"
+  version "0.1.7"
+  sha256 "3e3adeb8dd7c357124eae24c6e12348a79a9e82c9d85600ac4e3b86f00f29126"
 
   url "https://agentcenter.sh/download/AgentCenter-#{version}.dmg"
   name "AgentCenter"
